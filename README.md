@@ -25,6 +25,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement Dot Product | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. | https://www.tensortonic.com/problems/dot-product |
 | Implement Gradient Descent for a 1D Quadratic | Optimize a one-dimensional quadratic with iterative gradient descent and return the parameter trajectory. | https://www.tensortonic.com/problems/gradient-descent-quadratic |
 | Implement Manhattan Distance | Compute Manhattan distance between equal-length vectors by summing absolute coordinate differences. | https://www.tensortonic.com/problems/manhattan-distance |
+| KDA Context Parallelism | Implement Kimi K3 KDA context parallelism by processing sequence shards while carrying recurrent state across shard boundaries. | https://www.tensortonic.com/research/kimik3/k3-kda-context-parallel |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/sreeyukth_shankar)
 <!-- tensortonic:end -->
