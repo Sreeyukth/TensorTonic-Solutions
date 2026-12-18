@@ -26,6 +26,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement Gradient Descent for a 1D Quadratic | Optimize a one-dimensional quadratic with iterative gradient descent and return the parameter trajectory. | https://www.tensortonic.com/problems/gradient-descent-quadratic |
 | Implement Manhattan Distance | Compute Manhattan distance between equal-length vectors by summing absolute coordinate differences. | https://www.tensortonic.com/problems/manhattan-distance |
 | KDA Context Parallelism | Implement Kimi K3 KDA context parallelism by processing sequence shards while carrying recurrent state across shard boundaries. | https://www.tensortonic.com/research/kimik3/k3-kda-context-parallel |
+| Embedding Layer | Create PyTorch token embeddings and scale each lookup by the square root of the Transformer model dimension. | https://www.tensortonic.com/research/transformer/transformers-embedding |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/sreeyukth_shankar)
 <!-- tensortonic:end -->
