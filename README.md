@@ -33,6 +33,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | KDA Context Parallelism | Implement Kimi K3 KDA context parallelism by processing sequence shards while carrying recurrent state across shard boundaries. | https://www.tensortonic.com/research/kimik3/k3-kda-context-parallel |
 | Scaled Dot-Product Attention | Implement scaled dot-product attention in PyTorch using query-key scores, softmax weights, and value aggregation. | https://www.tensortonic.com/research/transformer/transformers-attention |
 | Embedding Layer | Create PyTorch token embeddings and scale each lookup by the square root of the Transformer model dimension. | https://www.tensortonic.com/research/transformer/transformers-embedding |
+| Patch Embedding | Implement Vision Transformer patch embeddings by splitting images into fixed patches and linearly projecting each patch. | https://www.tensortonic.com/research/vit/vit-patch-embedding |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/sreeyukth_shankar)
 <!-- tensortonic:end -->
